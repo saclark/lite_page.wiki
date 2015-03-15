@@ -9,7 +9,8 @@ class LoginPage
   page_url('http://www.example.com/login')
 end
 
-page = LoginPage.new(@browser)
+browser = Watir::Browser.new
+page = LoginPage.new(browser)
 
 page.page_url
 # => 'http://www.example.com/login'
