@@ -1,6 +1,10 @@
-The LitePage source is extremely small (currently fewer than 60 lines of code, excluding yard doc comments). As such, the best way to get familiar with the library is to simply [read the source](https://github.com/saclark/lite_page/tree/master/lib) or the [yard docs](http://www.rubydoc.info/github/saclark/lite_page/LitePage).
+The LitePage source is extremely small (currently fewer than 60 lines of code, excluding yard doc comments). As such, the best way to get familiar with the library is most likely to simply [read the source](https://github.com/saclark/lite_page/tree/master/lib) or the [yard docs](http://www.rubydoc.info/github/saclark/lite_page/LitePage). Regardless, documentation has been written up on the different parts of LitePage in this wiki:
+- [LitePage](https://github.com/saclark/lite_page/wiki/LitePage)
+- [PageInitializers](https://github.com/saclark/lite_page/wiki/PageInitializers)
+- [ElementFactory](https://github.com/saclark/lite_page/wiki/ElementFactory)
 
-But maybe the best way to gain an intuition for how LitePage works is by taking a look at a page class that uses LitePage, and then what that same class would look like with explicit definitions for each of the methods that would be dynamically defined using LitePage.
+## Documentation by Example
+Perhaps the best way to gain an intuition for how LitePage works is simply by taking a look at a page class that uses LitePage, and then what that same class would look like if we were to explicitly define each of the methods that would be dynamically defined using LitePage instead.
 
 Thus, this....
 ```ruby
@@ -20,7 +24,7 @@ class LoginPage
 end
 ```
 
-Essentially expands out to this...
+Would expand out to this...
 ```ruby
 class LoginPage
   def initialize(browser)
