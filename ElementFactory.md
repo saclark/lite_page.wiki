@@ -14,7 +14,7 @@ Each of these newly defined class methods serve to help define instance methods 
 1. A name (given as a symbol) with which you wish to access the element
 2. Selectors for locating the element
 
-For example, if I wish to define an instance method for accessing a username field on a page, I would do so with the following:
+For example, if I wish to define an instance method for accessing a username field on a page, I could do so like the following:
 ```ruby
 text_field(:username, :label => 'Username')
 ```
