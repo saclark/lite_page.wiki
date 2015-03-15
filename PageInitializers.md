@@ -1,0 +1,39 @@
+The `LitePage::PageInitializer` module provides two helper methods for instantiating page objects and driving the browser to their urls.
+
+## `on`
+The `on` method takes a page class and returns an instance of it. By default, `@browser` will be passed to the class's constructor when instantiating but you may pass a different browser instance as the second parameter if desired. You may also pass a block, in which case the class instance will be passed to it. Examples:
+
+```ruby
+on(LoginPage).login
+
+# using a different browser
+on(LoginPage, @my_other_browser).login
+
+# passing a block
+on(LoginPage) do |page|
+  page.login
+end
+```
+
+## `visit`
+The `visit` method takes a page class, drives the browser to that page's url, and returns an instance of the class. Optionally, you may pass in, as a second argument, a hash of query parameters to append to the page url that gets visited. As such, the `visit` method expects the given page class to have a `page_url` instance method defined which returns the page url. If the `page_url` instance method accepts any arguments, the query parameters hash will be passed to it, otherwise, they will be ignored. Classes that include `LitePage` and have defined a page url (via the `page_url` class method, e.g. `page_url('http://www.example.com/login')`) are eligible to be passed to the `visit` method.
+
+Just like the `on` method, `@browser` will be passed to the class's constructor by default when instantiating the class but you may pass a different browser instance as the third parameter to `visit`, if desired. Similarly, you may also pass a block, in which case the class instance will be passed to it. Examples:
+
+```ruby
+visit(LoginPage).login
+
+# with query parameters
+visit(LoginPage, :newuser => true).login
+
+# using a different browser (no query parameters)
+on(LoginPage, {}, @my_other_browser).login
+
+# using a different browser (with query parameters)
+on(LoginPage, { :newuser => true }, @my_other_browser).login
+
+# passing a block
+on(LoginPage) do |page|
+  page.login
+end
+```
