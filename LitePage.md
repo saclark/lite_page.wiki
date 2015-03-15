@@ -8,9 +8,9 @@ class LoginPage
   page_url('http://www.example.com/login')
 end
 
-# get the url
-LoginPage.new(@browser).page_url # => 'http://www.example.com/login'
+LoginPage.new(@browser).page_url
+# => 'http://www.example.com/login'
 
-# get the url with given query parameters appended
-LoginPage.new(@browser, :newuser => true).page_url # => 'http://www.example.com/login?newuser=true'
+LoginPage.new(@browser, :newuser => true).page_url
+# => 'http://www.example.com/login?newuser=true'
 ```
