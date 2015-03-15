@@ -1,5 +1,5 @@
 ## Assumptions
-First off, it is important to note that two basic assumptions are made by the `LitePage::ElementFactory` module:
+It is important to note that two basic assumptions are made by the `LitePage::ElementFactory` module:
 
 1. You are using Watir Webdriver and it has been loaded into the application.
 2. The including class has a browser instance stored in an instance variable named `@browser`
