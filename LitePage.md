@@ -8,9 +8,11 @@ class LoginPage
   page_url('http://www.example.com/login')
 end
 
-LoginPage.new(@browser).page_url
+page = LoginPage.new(@browser)
+
+page.page_url
 # => 'http://www.example.com/login'
 
-LoginPage.new(@browser, :newuser => true).page_url
+page.page_url(:newuser => true)
 # => 'http://www.example.com/login?newuser=true'
 ```
