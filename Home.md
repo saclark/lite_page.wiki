@@ -23,6 +23,13 @@ class LoginPage
   end
 end
 ```
+```ruby
+# If using Cucumber
+World(LitePage::PageInitializers)
+
+@browser = Watir::Browser.new
+visit(LoginPage).login('afinch', 'mockingbird60')
+```
 
 Would expand out to this...
 ```ruby
@@ -62,4 +69,11 @@ class LoginPage
     self.log_in_button.click
   end
 end
+```
+```ruby
+@browser = Watir::Browser.new
+login_page = LoginPage.new(@browser)
+
+@browser.goto(login_page.page_url)
+login_page.login('afinch', 'mockingbird60')
 ```
