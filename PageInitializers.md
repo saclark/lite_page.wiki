@@ -1,6 +1,6 @@
 The `LitePage::PageInitializer` module provides two helper methods for instantiating page objects and driving the browser to their urls.
 
-## Dependencies
+## Assumptions
 First off, it is important to note that the methods provided by this module (which accept a class name) expect that the given class's constructor takes a browser instance as its first and only argument. In addition, the `visit` method provided by this module also expects that the given class has a `page_url` instance method defined which returns the page's url, which you will learn more about below.
 
 ## `on`
