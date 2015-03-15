@@ -31,7 +31,7 @@ class LoginPage
     @browser = browser
   end
 
-  def self.page_url(query_params = {})
+  def page_url(query_params = {})
     uri = URI('http://www.example.com/login')
     existing_params = URI.decode_www_form(uri.query || '')
     new_params = query_params.to_a
