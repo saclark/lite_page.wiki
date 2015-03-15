@@ -1,7 +1,12 @@
-The `LitePage::PageInitializer` module provides two helper methods for instantiating page objects and driving the browser to their urls.
+The `LitePage::PageInitializers` module provides two helper methods for instantiating page objects and driving the browser to their urls.
+
+If you are using Cucumber, this module is intended to be included in the `World` instance like so:
+```ruby
+World(LitePage::PageInitializers)
+```
 
 ## Assumptions
-First off, it is important to note that the methods provided by this module (which accept a class name) expect that the given class's constructor takes a browser instance as its first and only argument. In addition, the `visit` method provided by this module also expects that the given class has a `page_url` instance method defined which returns the page's url, which you will learn more about below.
+It is important to note that the methods provided by this module (which accept a class name) expect that the given class's constructor takes a browser instance as its first and only argument. In addition, the `visit` method provided by this module also expects that the given class has a `page_url` instance method defined which returns the page's url, which you will learn more about below.
 
 ## `on`
 The `on` method takes a page class and returns an instance of it. By default, `@browser` will be passed to the class's constructor when instantiating but you may pass a different browser instance as the second parameter if desired. You may also pass a block, in which case the class instance will be passed to it. Examples:
