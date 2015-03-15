@@ -1,6 +1,6 @@
 The LitePage source is extremely small (currently fewer than 60 lines of code, excluding yard doc comments). As such, the best way to get familiar with the library is to simply [read the source](https://github.com/saclark/lite_page/tree/master/lib) or the [yard docs](http://www.rubydoc.info/github/saclark/lite_page/LitePage).
 
-But maybe the best way to gain an intuition for how LitePage works is by taking a look at a page class that uses LitePage, and then what that same class would look like with explicit definitions of each of the methods dynamically defined using LitePage.
+But maybe the best way to gain an intuition for how LitePage works is by taking a look at a page class that uses LitePage, and then what that same class would look like with explicit definitions for each of the methods that would be dynamically defined using LitePage.
 
 Thus, this....
 ```ruby
