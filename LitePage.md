@@ -1,7 +1,4 @@
-The `LitePage` module defines a constructor on the including class which takes a browser instance and stores it in an instance variable named `@browser`. It also defines a `page_url` class method.
-
-## `page_url`
-This method accepts a string representing the url for the page. When the `page_url` class method is called, it defines a new `page_url` instance method that will return the url. The `page_url` instance method optionally accepts a hash of query parameters which will be appended to the returned url.
+The `LitePage` module defines a constructor on the including class which takes a browser instance and stores it in an instance variable named `@browser`. It also defines a `page_url` class method, which accepts a string representing the url for the page and defines a new `page_url` instance method that returns the url. The `page_url` instance method optionally accepts a hash of query parameters which will be appended to the returned url.
 
 __Examples__:
 ```ruby
