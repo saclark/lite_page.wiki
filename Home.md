@@ -1,4 +1,4 @@
-The LitePage source is extremely small (currently fewer than 60 lines of code, excluding yard doc comments). As such, the best way to get familiar with the library is most likely to simply [read the source](https://github.com/saclark/lite_page/tree/master/lib) or the [yard docs](http://www.rubydoc.info/github/saclark/lite_page/LitePage). Regardless, documentation has been written up on the different parts of LitePage in this wiki:
+The LitePage source is _extremely_ small. As such, the best way to get familiar with the library is most likely to simply [read the source](https://github.com/saclark/lite_page/tree/master/lib) or the [yard docs](http://www.rubydoc.info/github/saclark/lite_page/LitePage). Regardless, documentation has been written up on the different parts of LitePage in this wiki:
 - [LitePage](https://github.com/saclark/lite_page/wiki/LitePage)
 - [PageInitializers](https://github.com/saclark/lite_page/wiki/PageInitializers)
 - [ElementFactory](https://github.com/saclark/lite_page/wiki/ElementFactory)
