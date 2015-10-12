@@ -37,13 +37,18 @@ visit(LoginPage).login
 visit(LoginPage, :newuser => true).login
 
 # using a different browser (no query parameters)
-on(LoginPage, {}, @my_other_browser).login
+visit(LoginPage, {}, @my_other_browser).login
 
 # using a different browser (with query parameters)
-on(LoginPage, { :newuser => true }, @my_other_browser).login
+visit(LoginPage, { :newuser => true }, @my_other_browser).login
 
 # passing a block
-on(LoginPage) do |page|
+visit(LoginPage) do |page|
+  page.login
+end
+
+# using all the things
+visit(LoginPage, { :newuser => true }, @my_other_browser) do |page|
   page.login
 end
 ```
