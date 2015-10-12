@@ -12,13 +12,15 @@ class LoginPage
   include LitePage
   page_url('http://www.example.com/login')
 
-  text_field(:username, :label => 'Username')
-  text_field(:password, :label => 'Password')
-  button(:log_in_button, :text => 'Log In')
+  def_elements(:@browser, {
+    :username_field => [:text_field, :id => 'username'],
+    :password_field => [:text_field, :id => 'password'],
+    :log_in_button => [:button, :value => 'Log In']
+  })
 
   def log_in(username, password)
-    self.username.set(username)
-    self.password.set(password)
+    self.username_field.set(username)
+    self.password_field.set(password)
     self.log_in_button.click
   end
 end
@@ -51,21 +53,21 @@ class LoginPage
     uri.to_s
   end
 
-  def username
-    @browser.text_field(:label => 'Username')
+  def username_field(selectors = {})
+    @browser.text_field({:label => 'username'}.merge(selectors))
   end
 
-  def password
-    @browser.text_field(:label => 'Password')
+  def password_field(selectors = {})
+    @browser.text_field({:label => 'password'}.merge(selectors))
   end
 
-  def log_in_button
-    @browser.button(:text => 'Log In')
+  def log_in_button(selectors = {})
+    @browser.button({:text => 'Log In'}.merge(selectors))
   end
 
   def log_in(username, password)
-    self.username.set(username)
-    self.password.set(password)
+    self.username_field.set(username)
+    self.password_field.set(password)
     self.log_in_button.click
   end
 end
