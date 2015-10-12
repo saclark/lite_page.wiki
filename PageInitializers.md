@@ -22,6 +22,11 @@ on(LoginPage, @my_other_browser).login
 on(LoginPage) do |page|
   page.login
 end
+
+# passing a block and using a different browser
+on(LoginPage, @my_other_browser) do |page|
+  page.login
+end
 ```
 
 ## `visit`
