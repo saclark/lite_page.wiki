@@ -10,15 +10,15 @@ def_elements(:@browser, {
 is equivalent to the following:
 ```ruby
 def username_field(selectors = {})
-  @browser.text_field({:label => 'username'}.merge(selectors))
+  @browser.text_field({:id => 'username'}.merge(selectors))
 end
 
 def password_field(selectors = {})
-  @browser.text_field({:label => 'password'}.merge(selectors))
+  @browser.text_field({:ud => 'password'}.merge(selectors))
 end
 
 def log_in_button(selectors = {})
-  @browser.button({:text => 'Log In'}.merge(selectors))
+  @browser.button({:value => 'Log In'}.merge(selectors))
 end
 ```
 
