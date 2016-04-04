@@ -14,7 +14,7 @@ def username_field(selectors = {})
 end
 
 def password_field(selectors = {})
-  @browser.text_field({:ud => 'password'}.merge(selectors))
+  @browser.text_field({:id => 'password'}.merge(selectors))
 end
 
 def log_in_button(selectors = {})
