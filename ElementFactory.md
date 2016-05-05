@@ -26,7 +26,9 @@ Note that the defined methods accept additional selectors as an optional paramet
 
 ```ruby
 # In your page object
-def_elements(:@browser, :user_table_row => [:div, :class => 'table-row'])
+def_elements(:@browser, {
+  :user_table_row => [:div, :class => 'table-row']
+})
 
 # Later on in your code
 page.user_table_row(:text => /John Smith/)
